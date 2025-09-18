@@ -1,0 +1,28 @@
+{
+  "name": "time-series-kafka-viz-server",
+  "version": "1.0.0",
+  "description": "Socket.io server with Kafka integration for time series visualization",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "kafkajs": "^2.2.4",
+    "socket.io": "^4.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "kafka",
+    "socket.io",
+    "real-time",
+    "time-series",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT"
+}
